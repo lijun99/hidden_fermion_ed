@@ -1,0 +1,6 @@
+# Compression test with spin-flip dressed field sf = <c_{j,dn} S^-_{j+delta}>_delta added to e, d, xo, xs (ed2d.py --allk);
+# all pairwise polarisation seeds; Hubbard U = 8 on 4x4 periodic and sheared 16. Output results/ed2d_sf
+--L1 4 0 --L2 0 4 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --out results/ed2d_sf --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 0 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --out results/ed2d_sf --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --out results/ed2d_sf --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --out results/ed2d_sf --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf

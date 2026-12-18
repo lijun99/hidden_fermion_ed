@@ -1,0 +1,4 @@
+# (pi, pi) spin/charge composites on the sheared-16 cluster (4,1),(0,4), bc (-1,+1), t' = -0.3, U = 8, x = 1/8: the paper's
+# hottest antinode (ground state a triplet; this is its S_z = 0 member). Q = (pi, pi) is not a cluster momentum; the fields
+# average over its nearest momenta (+-3/4, 1) pi (ed2d.register_pfield pts, --pset). Output results/ed2d_pQ
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --pset Q 0.75 1 -0.75 1 --corr --out results/ed2d_pQ --kinds c q e d SzQ SfQ RQ e+SzQ e+SfQ e+RQ d+SzQ d+SfQ d+RQ SzQ+SfQ SzQ+RQ SfQ+RQ

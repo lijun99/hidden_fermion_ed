@@ -1,0 +1,2 @@
+# dev/closure_fields.py, host A, 2026-12-05. x=1/4 tw(1/3,1), ks with ky > 0 (~265 GB host).
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --krylov 10 --w0s 0.1 0.2 0.3 --nsig 6 --ks 0 1 4 5 8 9 12 13 --nb 2 --out results/closure_fields

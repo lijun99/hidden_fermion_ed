@@ -1,0 +1,4 @@
+# 18-site (4,2)x(-1,4), x = 2/9 (nsig 7), U = 8, every k, fields c q e d. bc (+1,+1) is the only closed shell at U = 0
+# (t' = 0 and -0.3). Dim 1.0e9 (ground), 1.4e9 (addition). Run on host C in float64 (2026-12-03). Output on the data disk ($HF_DATA).
+--L1 4 2 --L2 -1 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out $HF_DATA/ed2d18 --kinds c q e d
+--L1 4 2 --L2 -1 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out $HF_DATA/ed2d18 --kinds c q e d

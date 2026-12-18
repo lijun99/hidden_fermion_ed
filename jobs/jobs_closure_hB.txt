@@ -1,0 +1,2 @@
+# dev/closure_fields.py, host B (128 GiB per-user cap), 2026-12-05. x=3/8 second half (~110 GB).
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --krylov 10 --w0s 0.1 0.2 0.3 --nsig 5 --ks 6 7 10 11 15 --nb 2 --out results/closure_fields

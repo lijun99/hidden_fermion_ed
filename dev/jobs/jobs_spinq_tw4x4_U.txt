@@ -1,0 +1,37 @@
+# S(q,w), N(q,w) at every q (ed2d.py --spinq --nok), twisted 4x4, t' = -0.3, U = 12 and 16, x = 3/16 and 1/4, the nine twists of the U scan (eps_phi threshold test), host A, 2026-12-10.
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.2 0.4 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.2 0.4 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1.0 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1.0 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.35 0.85 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.35 0.85 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.375 0.125 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.375 0.125 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.6 0.1 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.6 0.1 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.775 0.415 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.775 0.415 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.875 0.125 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.875 0.125 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1.0 1.0 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 12 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1.0 1.0 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.2 0.4 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.2 0.4 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1.0 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1.0 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.35 0.85 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.35 0.85 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.375 0.125 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.375 0.125 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.6 0.1 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.6 0.1 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.775 0.415 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.775 0.415 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.875 0.125 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.875 0.125 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1.0 1.0 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 16 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1.0 1.0 --nsig 6

@@ -1,0 +1,3 @@
+# 18-site (4,2)x(-1,4), t' = -0.3, Hubbard U = 8, every k: x = 1/9 (bc ++, closed, antinode) and x = 0 (bc +-).
+--L1 4 2 --L2 -1 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d18 --kinds c q e d
+--L1 4 2 --L2 -1 4 --bc 1 -1 --nsig 9 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d18 --kinds c q e d

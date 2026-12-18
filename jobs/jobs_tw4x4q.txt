@@ -1,0 +1,5 @@
+# Z_q / Z_c BZ map: twisted 4x4, Hubbard U = 8, t' = -0.3, x = 1/8 (nsig 7), one twist per symmetry class, every k, kinds c q.
+# Separate output folder (same file names as the c-only runs in ed2d_tw4x4).
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4q --kinds c q
+--L1 4 0 --L2 0 4 --twist 0.3333 1.0 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4q --kinds c q
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4q --kinds c q

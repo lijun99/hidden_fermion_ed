@@ -1,0 +1,8 @@
+# Doping x = 3/16 (three holes, 13 electrons) on the twisted 4x4, Hubbard U = 8, t' = -0.3, one twist per symmetry class,
+# every k, electron only. Odd electron number: spin0 pairs (N_up, N_dn) = (7, 6) and (6, 7), merged in the analysis.
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.3333 1.0 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.3333 1.0 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c

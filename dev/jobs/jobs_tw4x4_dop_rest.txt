@@ -1,0 +1,3 @@
+# Remainder of jobs_tw4x4_dop.txt (lines 11, 12) on host A GPUs 1 and 5. Output results/ed2d_tw4x4
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 5 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c

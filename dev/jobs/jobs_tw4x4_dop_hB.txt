@@ -1,0 +1,9 @@
+# Remainder of jobs_tw4x4_dop.txt (lines 13, 14, 16-21) on host B GPUs 0-7 (V100 16 GB). Output results/ed2d_tw4x4
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 8 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 1.0 1.0 --nsig 7 --ndn 8 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.6 0.1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.375 0.125 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.35 0.85 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.875 0.125 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.2 0.4 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.775 0.415 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_tw4x4 --kinds c

@@ -1,0 +1,16 @@
+# S(q,w), N(q,w) at every q (ed2d.py --spinq --nok), twisted 4x4, U = 8, t' = -0.3, three symmetric twists. host B, 2026-12-03.
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 7
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 8 --ndn 7
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 0.3333 --nsig 5
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1 --nsig 7
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1 --nsig 8 --ndn 7
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 0.3333 1 --nsig 5
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1 1 --nsig 7
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1 1 --nsig 8 --ndn 7
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1 1 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1 1 --nsig 6
+--L1 4 0 --L2 0 4 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --spinq --out results/ed2d_spinq_tw4x4 --twist 1 1 --nsig 5

@@ -1,0 +1,6 @@
+# 18-site (4,2)x(-1,4), x = 1/9 (nsig 8), U = 8, every k, electron only: the remaining real boundary conditions
+# (complex twists don't fit in memory at dim 2e9). Output results/ed2d18
+--L1 4 2 --L2 -1 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d18 --kinds c
+--L1 4 2 --L2 -1 4 --bc -1 -1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d18 --kinds c
+--L1 4 2 --L2 -1 4 --bc -1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d18 --kinds c
+--L1 4 2 --L2 -1 4 --bc -1 -1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d18 --kinds c

@@ -1,0 +1,18 @@
+# Doping / U / t' scan for the compression test (every k, c q e d). Sheared 16 = (4,1)x(0,4). One-hole runs: twisted (lifts the +-K
+# degeneracy), N_up = 8, N_dn = 7, spin-averaged spectra. t' = -0.3 scales all channels. Output results/ed2d_scan
+--L1 4 1 --L2 0 4 --twist 0.13 0.29 --nsig 8 --ndn 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --twist 0.13 0.29 --nsig 8 --ndn 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 0 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 5 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 0 --L2 0 4 --bc 1 -1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 5 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 -1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 4 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 4 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 6 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 10 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 12 --fullk --out results/ed2d_scan --kinds c q e d
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 12 --fullk --out results/ed2d_scan --kinds c q e d

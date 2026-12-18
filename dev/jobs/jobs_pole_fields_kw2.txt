@@ -1,0 +1,8 @@
+# Next composite level (dev/pole_fields.py --kw --krylov 6, via dev/pole_fields_cplx.py), 4x4, U = 8. host C float64 (user-approved),
+# 2026-12-04, at most 3 jobs at once; the two (7,7) jobs (~250 GB host RAM each) run one after the other on GPU 0.
+# tw(0.375,0.125) t'=0 x=1/8 (gap 0.114), all ks; tw(1/3,1) t'=-0.3 x=1/4 (0.078) and 3/8 (0.058), ks with ky > 0 (ky -> -ky mirror);
+# tw(1,1) t'=-0.3 x=1/8 (0.040, marginal), stars ks 0 1 5. Output results/pole_fields_kw
+--L1 4 0 --L2 0 4 --twist 0.375 0.125 --tp 0 --U 8 --nsig 7 --kw --krylov 6 --out results/pole_fields_kw
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 7 --ks 0 1 5 --kw --krylov 6 --out results/pole_fields_kw
+--L1 4 0 --L2 0 4 --twist 0.3333 1.0 --tp -0.3 --U 8 --nsig 6 --ks 0 1 4 5 8 9 12 13 --kw --krylov 6 --out results/pole_fields_kw
+--L1 4 0 --L2 0 4 --twist 0.3333 1.0 --tp -0.3 --U 8 --nsig 5 --ks 0 1 4 5 8 9 12 13 --kw --krylov 6 --out results/pole_fields_kw

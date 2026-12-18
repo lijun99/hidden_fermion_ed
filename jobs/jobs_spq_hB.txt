@@ -1,0 +1,6 @@
+# Doping extension of the spin-fluctuation vs hidden-fermion test on the sheared 16-site cluster, bc (-1,+1), U = 8 (host B V100 16 GB:
+# real clusters only). Odd electron numbers: both spins, no --corr (equal_time assumes N_up = N_dn). Output results/ed2d_spq
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 8 --ndn 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --out results/ed2d_spq --kinds c
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --ndn 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --out results/ed2d_spq --kinds c
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --corr --out results/ed2d_spq --kinds c
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --spinq --corr --out results/ed2d_spq --kinds c

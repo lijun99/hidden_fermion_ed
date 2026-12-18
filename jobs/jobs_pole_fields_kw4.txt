@@ -1,0 +1,2 @@
+# Rerun of jobs_pole_fields_kw3.txt line 2 (OOM-killed on host B: 128 GiB per-user cgroup cap; needs ~155 GB). host C GPU 0, 2026-12-04.
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 6 --ks 0 1 5 --kw --krylov 6 --out results/pole_fields_kw

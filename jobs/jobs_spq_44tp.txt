@@ -1,0 +1,2 @@
+# Half-filled periodic 4x4 with t' = -0.3 for the S(p,w) test (2026-12-02): separates t' from cluster shape (the sheared cluster lacks Q).
+--L1 4 0 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --corr --out results/ed2d_spq --kinds c

@@ -1,0 +1,7 @@
+# Test of the (pi, pi) fold: basis {e, d, SzQ, SfQ, RQ} with SzQ = c_up sum_d (-1)^d S^z_{j+d}, SfQ = sum_d (-1)^d S^-_{j+d} c_dn,
+# RQ = c_up sum_d (-1)^d (n_{j+d} - 1) (ed2d.register_pfield, p = Q), all pairwise polarisation seeds, plus equal-time
+# correlations. Hubbard U = 8, 4x4: periodic x = 1/8 and x = 0, twisted (pi/3, pi/3) x = 1/8 at t' = -0.3 and 0. Output results/ed2d_pQ
+--L1 4 0 --L2 0 4 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --pfield Q 1 1 --corr --out results/ed2d_pQ --kinds c q e d SzQ SfQ RQ e+SzQ e+SfQ e+RQ d+SzQ d+SfQ d+RQ SzQ+SfQ SzQ+RQ SfQ+RQ
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --pfield Q 1 1 --corr --out results/ed2d_pQ --kinds c q e d SzQ SfQ RQ e+SzQ e+SfQ e+RQ d+SzQ d+SfQ d+RQ SzQ+SfQ SzQ+RQ SfQ+RQ
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --pfield Q 1 1 --corr --out results/ed2d_pQ --kinds c q e d SzQ SfQ RQ e+SzQ e+SfQ e+RQ d+SzQ d+SfQ d+RQ SzQ+SfQ SzQ+RQ SfQ+RQ
+--L1 4 0 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --pfield Q 1 1 --corr --out results/ed2d_pQ --kinds c q e d SzQ SfQ RQ e+SzQ e+SfQ e+RQ d+SzQ d+SfQ d+RQ SzQ+SfQ SzQ+RQ SfQ+RQ

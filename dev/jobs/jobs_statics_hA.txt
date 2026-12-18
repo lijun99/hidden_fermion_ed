@@ -1,0 +1,25 @@
+# Static composite ladder (dev/spinfermion; App. "Spin-fluctuation forms of the self-energy", composite closure): dev/fields_sym.py
+# statics mode (exact S = <{a, b+}>, M1 = <{[a, H], b+}> of all two-site fields W + W5, plus the electron chains), all 16 k,
+# twisted 4x4, t' = -0.3, U = 8, x = 1/16 - 3/8 (both S_z at odd N), three twist classes. host A GPUs 0-7, 2026-12-08/09,
+# ~10-60 min each. Output results/statics_fields (-> $HF_DATA). Run with ed2d_batch.py --mode statics (driver run_statics_hA.sh).
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 8 --ndn 7 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 7 --ndn 8 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 7 --ndn 7 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 7 --ndn 6 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 6 --ndn 7 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 6 --ndn 6 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --nsig 5 --ndn 5 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 8 --ndn 7 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 7 --ndn 8 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 7 --ndn 7 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 7 --ndn 6 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 6 --ndn 7 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 6 --ndn 6 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 1 --tp -0.3 --U 8 --nsig 5 --ndn 5 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 8 --ndn 7 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 7 --ndn 8 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 7 --ndn 7 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 7 --ndn 6 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 6 --ndn 7 --nb 76 --allow-degenerate --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 6 --ndn 6 --nb 76 --out results/statics_fields
+--L1 4 0 --L2 0 4 --twist 1 1 --tp -0.3 --U 8 --nsig 5 --ndn 5 --nb 76 --out results/statics_fields

@@ -1,0 +1,8 @@
+# Spin-fluctuation vs hidden-fermion test (2026-12-02): electron spectra at every k plus S^zz, S^+-, S^-+, N(p, w) at every
+# periodic p (ed2d.spin_charge) and equal-time correlations, U = 8. Doped antinode clusters (Table tab:pQ) and two half-filled
+# references. Output results/ed2d_spq
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --corr --out results/ed2d_spq --kinds c
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --corr --out results/ed2d_spq --kinds c
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --spinq --corr --out results/ed2d_spq --kinds c
+--L1 4 0 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --spinq --corr --out results/ed2d_spq --kinds c
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --spinq --corr --out results/ed2d_spq --kinds c

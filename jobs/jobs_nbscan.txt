@@ -1,0 +1,13 @@
+# Non-local closure check in the doped regime: e, d plus neighbour charge (xo, xs) and spin-flip (sf) fields, all pairwise
+# polarisation seeds, every k. Sheared 16 = (4,1)x(0,4); 4x4 = (4,0)x(0,4). One hole: --spin0 runs at (8,7) and (7,8),
+# merged by analyze_compress_nb.merge_spin0 (sf is spin-up only). Output results/ed2d_nbscan
+--L1 4 1 --L2 0 4 --twist 0.13 0.29 --nsig 8 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --twist 0.13 0.29 --nsig 7 --ndn 8 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --twist 0.13 0.29 --nsig 8 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --twist 0.13 0.29 --nsig 7 --ndn 8 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 12 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 0 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --bc 1 -1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_nbscan --kinds c q e d xo xs sf e+xo e+xs e+sf d+xo d+xs d+sf xo+xs xo+sf xs+sf

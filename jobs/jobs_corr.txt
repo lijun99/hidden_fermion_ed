@@ -1,0 +1,16 @@
+# Equal-time correlations (ed2d.equal_time) for the runs whose eps_q(k) = a_1(k) was fitted: the scan (N_up = N_dn runs) and
+# the periodic 4x4 at U = 8, x = 0 and 1/8. Ground state only (--nok). Output results/ed2d_corr
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 0 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc -1 1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 5 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 0 --L2 0 4 --bc 1 -1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 5 --tAA 1 --tAB 1 --tBB 1 --U 8 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 -1 --nsig 6 --tAA 1 --tAB 1 --tBB 1 --U 8 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 4 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 4 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 12 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 1 --L2 0 4 --bc 1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 12 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 0 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --nok --corr --out results/ed2d_corr --kinds c
+--L1 4 0 --L2 0 4 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --nok --corr --out results/ed2d_corr --kinds c

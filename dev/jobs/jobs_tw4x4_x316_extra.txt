@@ -1,0 +1,13 @@
+# Extra generic twists, twisted 4x4, t' = -0.3, x = 3/16 (spin0 pairs), host B GPUs 0-7 (2026-12-03). Output results/ed2d_tw4x4
+--L1 4 0 --L2 0 4 --twist 0.6 0.1 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.6 0.1 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.375 0.125 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.375 0.125 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.35 0.85 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.35 0.85 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.875 0.125 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.875 0.125 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.2 0.4 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.2 0.4 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.775 0.415 --nsig 7 --ndn 6 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c
+--L1 4 0 --L2 0 4 --twist 0.775 0.415 --nsig 6 --ndn 7 --spin0 --tAA 1 --tAB 1 --tBB 1 --U 8 --tp -0.3 --fullk --out results/ed2d_tw4x4 --kinds c

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.so
+# Data and figures are kept outside the repository (local checkouts may link them in).
+results
+figures
+*.npz
+.claude/

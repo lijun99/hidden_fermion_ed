@@ -1,0 +1,4 @@
+# dev/closure_fields.py with threaded overlaps (restart 2026-12-05 ~11:10; old overlaps were host-bound). host C GPUs 0 1.
+# x=1/8 tw(1/3,1/3) ks 2 5 7 11 (~490 GB); x=3/8 remaining ks 7 10 11 15 (moved from host B; k6 saved there, k0-3,5 done here).
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --krylov 10 --w0s 0.1 0.2 0.3 --nsig 7 --ks 2 5 7 11 --nb 4 --out results/closure_fields
+--L1 4 0 --L2 0 4 --twist 0.3333 0.3333 --tp -0.3 --U 8 --krylov 10 --w0s 0.1 0.2 0.3 --nsig 5 --ks 7 10 11 15 --nb 8 --out results/closure_fields

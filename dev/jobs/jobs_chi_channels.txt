@@ -1,0 +1,19 @@
+# chi channel decomposition (dev/chi_channels.py), twisted 4x4, U = 8, t' = -0.3, all k, channels S N (P = remainder). host A, 2026-12-03.
+# Odd N only at complex twists (real-mode odd-N ground states are +-K degenerate).
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 1 1 --nsig 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 8 --ndn 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 7 --ndn 8
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 6 --ndn 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 8 --ndn 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 7 --ndn 8
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 7 --ndn 6
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 6 --ndn 7
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 6
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 6
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 1 1 --nsig 6
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 0.3333 --nsig 5
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 0.3333 1 --nsig 5
+--L1 4 0 --L2 0 4 --tp -0.3 --U 8 --m 200 --out results/chi_channels --twist 1 1 --nsig 5

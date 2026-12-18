@@ -1,0 +1,6 @@
+# 18-site cluster (4,2)x(-1,4), Hubbard U = 8, every k, fields c q e d. bc (+1,-1): antinode (pi,0) on the Fermi surface;
+# bc (-1,+1): Fermi momentum near the node. x = 1/9 (nsig 8, closed shell) first, then half filling. Output results/ed2d18
+--L1 4 2 --L2 -1 4 --bc 1 -1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d18 --kinds c q e d
+--L1 4 2 --L2 -1 4 --bc -1 1 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d18 --kinds c q e d
+--L1 4 2 --L2 -1 4 --bc 1 -1 --nsig 9 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d18 --kinds c q e d
+--L1 4 2 --L2 -1 4 --bc -1 1 --nsig 9 --tAA 1 --tAB 1 --tBB 1 --U 8 --fullk --out results/ed2d18 --kinds c q e d

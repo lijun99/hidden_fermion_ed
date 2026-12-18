@@ -1,0 +1,4 @@
+# Compression test: removal + addition at all 6 point-group stars, 4x4 periodic, x = 0 and 1/8
+# Hubbard U = 8; output results/ed2d_allk
+--L1 4 0 --L2 0 4 --nsig 8 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --out results/ed2d_allk
+--L1 4 0 --L2 0 4 --nsig 7 --tAA 1 --tAB 1 --tBB 1 --U 8 --allk --out results/ed2d_allk
